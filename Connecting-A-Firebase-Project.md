@@ -1,2 +1,0 @@
-- [ ] create a new project 
-- [ ] set to the blaze plan 
