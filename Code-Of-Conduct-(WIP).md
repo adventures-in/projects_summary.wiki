@@ -13,3 +13,9 @@
 
 #### DO make polite requests rather than issue commands 
 - for example, "please change X to Y" is better than "change X to Y" but "looks good, how would you feel about changing X to Y?" is better again 
+
+#### TRY to rebuild trust after interpersonal conflict 
+- conflict is inevitable, we are all humans with egos 
+- there will always be different ways to interpret guidelines, comments, etc. and without trust between colleagues it is likely conflict will quickly and frequently re-occur 
+- try to have a conversation with the aim of rebuilding trust 
+
