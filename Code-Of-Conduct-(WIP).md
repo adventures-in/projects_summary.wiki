@@ -4,3 +4,10 @@
 - [flutter/CODE_OF_CONDUCT.md at master · flutter/flutter](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md)
 - [Contributor Covenant: A Code of Conduct for Open Source Projects](https://www.contributor-covenant.org/)
   - [vscode-git-graph/CODE_OF_CONDUCT.md at develop · mhutchie/vscode-git-graph](https://github.com/mhutchie/vscode-git-graph/blob/develop/CODE_OF_CONDUCT.md)
+
+## WIP 
+
+AVOID stating your opinion as fact 
+- doing so indicates opposing opinions are wrong and means that stating an opposing an opinion is already an argument 
+- doing so also indicates (perhaps counterintuitively) that you are actually less likely to understand the subject matter (see [Dunning-Kruger](https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect) effect) 
+
