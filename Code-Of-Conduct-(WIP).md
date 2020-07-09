@@ -7,7 +7,9 @@
 
 ## WIP 
 
-AVOID stating your opinion as fact 
+#### AVOID stating your opinion as fact 
 - doing so indicates opposing opinions are wrong and means that stating an opposing an opinion is already an argument 
 - doing so also indicates (perhaps counterintuitively) that you are actually less likely to understand the subject matter (see [Dunning-Kruger](https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect) effect) 
 
+#### DO make polite requests rather than issue commands 
+- for example, "please change X to Y" is better than "change X to Y" but "looks good, how would you feel about changing X to Y?" is better again 
