@@ -19,3 +19,8 @@
 - there will always be different ways to interpret guidelines, comments, etc. and without trust between colleagues it is likely conflict will quickly and frequently re-occur 
 - try to have a conversation with the aim of rebuilding trust 
 
+#### DO respond 
+- ignoring good faith questions and requests makes people less likely to want to work together 
+- this should be balanced with (AVOID pestering or badgering) and politely responding that you don't want to continue a discussion, ideally with an explanation, should be respected
+
+#### AVOID pestering or badgering 
