@@ -1,3 +1,7 @@
+Interesting Examples: 
+
+- [graphql-flutter/CONTRIBUTING.md at master · zino-app/graphql-flutter](https://github.com/zino-app/graphql-flutter/blob/master/CONTRIBUTING.md)
+- [flutter/CONTRIBUTING.md at master · flutter/flutter](https://github.com/flutter/flutter/blob/master/CONTRIBUTING.md) 
 
 #### 1. Change = (relevant) Issue + PR 
 
