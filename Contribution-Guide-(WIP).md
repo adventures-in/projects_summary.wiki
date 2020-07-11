@@ -15,3 +15,5 @@ If you would like to make a change:
 #### 3. Changes in a PR should all be relevant to solving the associated issue 
 - everyone contributing should have the chance to discuss a change in relation to the relevant issue
 - when changes are solving a well described issue it's much easier for reviewers to understand and potentially for collaborative contributions to be discussed 
+- references:
+  - [The Ten Commandments of Clean Code | by Deeter Cesler | The Startup | Medium](https://medium.com/swlh/the-ten-commandments-of-clean-code-89b22a6f01d1)
