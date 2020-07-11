@@ -24,3 +24,7 @@
 - this should be balanced with (AVOID pestering or badgering) and politely responding that you don't want to continue a discussion, ideally with an explanation, should be respected
 
 #### AVOID pestering or badgering 
+
+#### DO provide your reasoning when making a suggestion or request 
+- if others have to explain their reasoning there is an asymmetry of effort, creating a barrier to expressing a different opinion 
+- see for example [Brandolini's law - Wikipedia](https://en.wikipedia.org/wiki/Brandolini%27s_law) 
