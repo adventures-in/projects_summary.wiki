@@ -28,3 +28,6 @@
 #### DO provide your reasoning when making a suggestion or request 
 - if others have to explain their reasoning there is an asymmetry of effort, creating a barrier to expressing a different opinion 
 - see for example [Brandolini's law - Wikipedia](https://en.wikipedia.org/wiki/Brandolini%27s_law) 
+
+#### PREFER acknowledging receipt of comments
+- just something like "seen it, thanks, nothing to add" is very helpful 
