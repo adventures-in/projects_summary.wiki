@@ -1,3 +1,5 @@
+See [Notes on Open Source Governance Models](https://gist.github.com/calebamiles/c578f88403b2fcb203deb5c9ef941d98)
+
 # Template 
 
 ## Types 
