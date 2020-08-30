@@ -8,27 +8,29 @@
 
 ## WIP 
 
-#### AVOID stating your opinion as fact 
-- doing so indicates opposing opinions are wrong and means that stating an opposing an opinion is already an argument 
-- doing so also indicates (perhaps counterintuitively) that you are actually less likely to understand the subject matter (see [Dunning-Kruger](https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect) effect) 
+### Code Reviews 
 
 #### DO make polite requests rather than issue commands 
 - for example, "please change X to Y" is better than "change X to Y" but "looks good, how would you feel about changing X to Y?" is better again 
+
+#### DO respond 
+- ignoring good faith questions and requests makes people less likely to want to work together 
+- this should be balanced with (AVOID pestering or badgering) and politely responding that you don't want to continue a discussion, ideally with an explanation, should be respected 
+- acknowledging receipt of comments, even just with something like "seen it, thanks, nothing to add" is very helpful 
+
+### Community 
 
 #### TRY to rebuild trust after interpersonal conflict 
 - conflict is inevitable, we are all humans with egos 
 - there will always be different ways to interpret guidelines, comments, etc. and without trust between colleagues it is likely conflict will quickly and frequently re-occur 
 - try to have a conversation with the aim of rebuilding trust 
 
-#### DO respond 
-- ignoring good faith questions and requests makes people less likely to want to work together 
-- this should be balanced with (AVOID pestering or badgering) and politely responding that you don't want to continue a discussion, ideally with an explanation, should be respected
+#### PREFER presenting your opinion as opinion rather than fact 
+- opinions presented as fact implies all opposing opinions are wrong and creates a space where stating an opposing an opinion is already an argument 
+- it may be worth noting that opinions presented as fact indicate (perhaps counterintuitively) that you are actually less likely to understand the subject matter (see [Dunning-Kruger](https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect) effect) 
 
 #### AVOID pestering or badgering 
 
 #### DO provide your reasoning when making a suggestion or request 
 - if others have to explain their reasoning there is an asymmetry of effort, creating a barrier to expressing a different opinion 
 - see for example [Brandolini's law - Wikipedia](https://en.wikipedia.org/wiki/Brandolini%27s_law) 
-
-#### PREFER acknowledging receipt of comments
-- just something like "seen it, thanks, nothing to add" is very helpful 
