@@ -10,7 +10,8 @@
 
 ### Code Reviews 
 
-#### DO make polite requests rather than issue commands 
+#### DO make polite requests 
+- polite requests will probably be more appreciated than issuing commands 
 - for example, "please change X to Y" is better than "change X to Y" but "looks good, how would you feel about changing X to Y?" is better again 
 
 #### DO respond 
