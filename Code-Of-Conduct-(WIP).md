@@ -38,6 +38,37 @@ This is very much a WIP - please feel free to suggest improvements on our [Disco
 - if others have to explain their reasoning there is an asymmetry of effort, creating a barrier to expressing a different opinion 
 - see for example [Brandolini's law - Wikipedia](https://en.wikipedia.org/wiki/Brandolini%27s_law) 
 
+## Meetups 
+
+#### DO come to events if you want to participate as described in the event description 
+- working on your own project / co-learning / collaborating 
+
+#### DON'T come to events if you don't want to participate as described in the event description 
+
+#### DO feel free to ask people what they are up to 
+- showing an interest in what others are working on is part of why we're here 
+
+#### DO be respectful if other people are focused on something 
+- if someone indicates they don't want to chat at that time, it is important to respect that 
+
+#### TRY to wait for a good time to join a conversation 
+- when a group is working together on something, if you are not already part of the conversation it can break the group's flow to jump in suddenly 
+- balance this with DO feel free to ask people what they are up to 
+
+#### DON’T take on a role if you have not been asked to 
+- there are no teacher or expert roles in this group, everyone is an equal participant 
+- there is a single organiser role, limited to [Organizers < Meetups < Adventures In](https://docs.google.com/document/d/1o5pPt9o55dLRVpjMlM_Sox62N43MoAU_dcMBipKARgA/edit#)
+
+#### AVOID taking on a teaching or expert role 
+- everyone should be treated with respect and not made to feel inferior 
+- we can help others or answer questions without taking on a role with a superior/inferior dynamic 
+
+#### AVOID monopolising conversation 
+- taking up a large amount of the available bandwidth takes away from other people's experience 
+
+#### AVOID always contradicting 
+- repeatedly contradicting people, particularly when the statement you are contradicting was not a strong statement, creates a negative environment and limits the flow of ideas 
+
 ## Discourse 
 
 #### TRY to provide a resource rather than stating a fact without evidence 
