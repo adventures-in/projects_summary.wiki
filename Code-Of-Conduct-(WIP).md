@@ -10,7 +10,7 @@
 
 This is very much a WIP - please feel free to suggest improvements on our [Discord](https://discourse.adventuresin.network/)
 
-### Code Reviews 
+## Code Reviews 
 
 #### DO make polite requests 
 - polite requests will probably be more appreciated than issuing commands 
@@ -21,7 +21,7 @@ This is very much a WIP - please feel free to suggest improvements on our [Disco
 - this should be balanced with (AVOID pestering or badgering) and politely responding that you don't want to continue a discussion, ideally with an explanation, should be respected 
 - acknowledging receipt of comments, even just with something like "seen it, thanks, nothing to add" is very helpful 
 
-### Community 
+## Community 
 
 #### TRY to rebuild trust after interpersonal conflict 
 - conflict is inevitable, we are all humans with egos 
@@ -37,3 +37,13 @@ This is very much a WIP - please feel free to suggest improvements on our [Disco
 #### DO provide your reasoning when making a suggestion or request 
 - if others have to explain their reasoning there is an asymmetry of effort, creating a barrier to expressing a different opinion 
 - see for example [Brandolini's law - Wikipedia](https://en.wikipedia.org/wiki/Brandolini%27s_law) 
+
+## Discourse 
+
+#### TRY to provide a resource rather than stating a fact without evidence 
+- many disagreements can be avoided by providing a reference from the outset 
+- sharing sources of high quality references benefits everyone 
+
+#### AVOID presenting opinion as a fact 
+- believing strongly there is only one answer and that you know it is still an opinion
+- presenting an opinion as fact often shuts down other ideas or different opinions 
