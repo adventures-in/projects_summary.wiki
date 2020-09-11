@@ -38,7 +38,12 @@ This is very much a WIP - please feel free to suggest improvements on our [Disco
 - if others have to explain their reasoning there is an asymmetry of effort, creating a barrier to expressing a different opinion 
 - see for example [Brandolini's law - Wikipedia](https://en.wikipedia.org/wiki/Brandolini%27s_law) 
 
-## Meetups 
+## Meetups: Online 
+
+#### TRY to make people feel welcome when they arrive late 
+- if pair-programming and people arrive, briefly run them through the overall structure of the app, describe the problem you’re solving and navigate from the entry point through to what you’re working on 
+
+## Meetups: General 
 
 #### DO come to events if you want to participate as described in the event description 
 - working on your own project / co-learning / collaborating 
