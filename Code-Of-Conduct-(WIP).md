@@ -8,6 +8,8 @@
 
 ## WIP 
 
+This is very much a WIP - please feel free to suggest improvements on our [Discord](https://discourse.adventuresin.network/)
+
 ### Code Reviews 
 
 #### DO make polite requests 
